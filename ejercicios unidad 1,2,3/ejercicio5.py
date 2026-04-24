@@ -1,0 +1,1 @@
+#ejercio 1 la entrada son 4 numeros naturales y el tipo de dato es un int y la salida es el resultado de sumar los 4 numeros naturales, el tipo de dato es un print

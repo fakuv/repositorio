@@ -1,0 +1,6 @@
+nombre1=input("ingrese su nombre todo en minuscula:")
+nombre2=input("ingrese su nombre todo en miniscula:")
+total1=len(nombre1)
+total2=len(nombre2)
+print("el primer nombre tiene",total1)
+print("el segundo nombre tiene",total2)

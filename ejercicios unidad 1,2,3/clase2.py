@@ -1,0 +1,1 @@
+print("\tBienvenidos\n \"Catedra De Programacion 1\" \n \tCiclo 2026")
